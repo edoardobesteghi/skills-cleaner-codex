@@ -1,6 +1,8 @@
 # Skills Cleaner for Codex
 
-Find local Codex skills with overlapping instructions and check which skill files Codex has actually read. This independent, Python standard-library implementation is inspired by [amebahead/skills-cleaner for Claude Code](https://github.com/amebahead/skills-cleaner).
+> **[amebahead](https://github.com/amebahead) created the original [Skills Cleaner for Claude Code](https://github.com/amebahead/skills-cleaner).** Full credit for the idea and the workflow for listing skills, searching by name, profiling usage, and reviewing duplicates belongs to amebahead.
+
+This community adaptation brings that workflow to Codex. It uses Python to read Codex skill directories and local activity records, and it can archive a selected skill so you can restore it later.
 
 ## Install
 
