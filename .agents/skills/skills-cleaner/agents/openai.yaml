@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skills Cleaner"
+  short_description: "Find duplicate Codex skills and inspect observed usage"
+  default_prompt: "Use $skills-cleaner to review duplicate Codex skills and their recorded usage."
